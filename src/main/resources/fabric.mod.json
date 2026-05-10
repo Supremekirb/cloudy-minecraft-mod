@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "cloudy",
+	"version": "${version}",
+	"name": "Cloudy",
+	"description": "Adds a little bit of variance to Minecraft's weather, without changing gameplay.",
+	"authors": [
+		"SupremeKirb"
+	],
+	"contact": {
+		"homepage": "https://supremekirb.neocities.org",
+		"sources": "https://github.com/supremekirb/cloudy-minecraft-mod"
+	},
+	"license": "GPLv3",
+	"icon": "assets/cloudy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.supremekirb.cloudy.Cloudy"
+		],
+		"client": [
+			"com.supremekirb.cloudy.client.CloudyClient"
+		]
+	},
+	"mixins": [
+		"cloudy.mixins.json",
+		{
+			"config": "cloudy.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
