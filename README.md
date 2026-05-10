@@ -1,6 +1,6 @@
 # Cloudy
 
-A small Minecraft mod that lets the weather a bit outside of rain and thunderstorms. During non-rainy weather, the following can occur:
+A small Minecraft mod that lets the weather change a bit outside of rain and thunderstorms. During non-rainy weather, the following can occur:
 - Clear weather
     - No clouds in the sky
     - Otherwise the same as vanilla
